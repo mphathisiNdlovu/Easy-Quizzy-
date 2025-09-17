@@ -1,0 +1,26 @@
+Explanation of the JavaScript Code
+
+1. **Data Structure**: 
+The `questions` object contains four topics, each with six questions.
+Each question has a text, an array of options, and the correct answer.
+
+2. **Starting the Quiz**: 
+The `startQuiz` function initializes the quiz by setting the current topic,
+resetting the score and question index, and displaying the quiz section while
+hiding the topic selection.
+
+3. **Displaying Questions**: 
+The `displayQuestion` function shows the current question and its options.
+It creates buttons for each option and assigns a click event to check the answer.
+
+4. **Checking Answers**: 
+The `checkAnswer` function compares the selected option with the correct answer.
+If correct, it increments the score. It also checks if there are more questions to display
+or if it should show the result.
+
+5. **Showing Results**: The `showResult` function hides the quiz and displays the score.
+
+6. **Restarting the Quiz**: The `restartQuiz` function resets the view to allow the user 
+to select a topic again.
+
+ 
